@@ -24,6 +24,8 @@ import analyzerRoutes from './routes/analyzer.routes';
 
 const app = express();
 
+app.set('trust proxy', 1);
+
 // Security middleware
 app.use(helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' } }));
 app.use(cors(corsOptions));
